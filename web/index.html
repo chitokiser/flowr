@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>여행사꽃 - 당신의 꿈의 여행</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo"><img src="images/logo.png" alt="여행사꽃 로고" style="height: 50px;"></a>
+            <ul>
+                <li><a href="#destinations">여행지</a></li>
+                <li><a href="#packages">패키지</a></li>
+                <li><a href="#about">회사소개</a></li>
+                <li><a href="#contact">문의</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>잊지 못할 여행을 떠나보세요</h1>
+                <p>여행사꽃과 함께라면 당신의 다음 모험이 현실이 됩니다.</p>
+                <a href="#packages" class="btn">패키지 보기</a>
+            </div>
+        </section>
+
+  <section id="destinations">
+  <h2>추천 여행지</h2>
+  <div class="card-container"></div>
+</section>
+
+<section id="packages">
+  <h2>스페셜 패키지</h2>
+  <div class="card-container"></div>
+</section>
+
+
+        <section id="about">
+            <h2>우리에 대해</h2>
+            <p>"여행사꽃"은 단순한 여행사가 아닙니다. 우리는 모든 고객에게 맞춤화된 경험을 제공하여 평생 기억에 남을 추억을 만들어 드립니다.</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>문의: contact@flowertravel.com | 044-864-1470 Fax 0508 9600 1470</p>
+        <p>&copy; 세종시 장군면 산학리길 75-3 103호 (애드모아 빌딩). All Rights Reserved.</p>
+    </footer>
+
+    <script src="src/script.js"></script>
+
+    <script type="module">
+  import { renderSections } from './src/sectionRender.js';
+  import { mountCMS } from './src/sectionCMS.js';
+  document.addEventListener('DOMContentLoaded', () => {
+    renderSections();
+    mountCMS();
+  });
+</script>
+</body>
+
+</body>
+</html>
